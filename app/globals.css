@@ -1,26 +1,108 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --nagem-gold: #d6a443;
+  --nagem-gold-dark: #8c6a1f;
+  --nagem-gold-soft: #e8c98a;
+  --nagem-cream: #f7f3eb;
+  --nagem-cream-deep: #efe8dc;
+  --nagem-ivory: #fffdf8;
+  --nagem-ink: #000000;
+  --nagem-muted: #5c564c;
+  --nagem-line: #e5dfd3;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-nagem-gold: var(--nagem-gold);
+  --color-nagem-gold-dark: var(--nagem-gold-dark);
+  --color-nagem-gold-soft: var(--nagem-gold-soft);
+  --color-nagem-cream: var(--nagem-cream);
+  --color-nagem-cream-deep: var(--nagem-cream-deep);
+  --color-nagem-ivory: var(--nagem-ivory);
+  --color-nagem-ink: var(--nagem-ink);
+  --color-nagem-muted: var(--nagem-muted);
+  --color-nagem-line: var(--nagem-line);
+  --font-serif: var(--font-playfair);
+  --font-sans: var(--font-dm-sans);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
+}
+
+::selection {
+  background: var(--nagem-gold);
+  color: #000;
+}
+
+section[id] {
+  scroll-margin-top: 92px;
+}
+
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--nagem-gold-dark);
+  outline-offset: 3px;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--nagem-cream);
+  color: var(--nagem-ink);
+  font-family: var(--font-dm-sans), system-ui, sans-serif;
+}
+
+@keyframes hero-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes hero-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes hero-draw-arc {
+  from {
+    stroke-dashoffset: 1400;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.hero-animate-up {
+  animation: hero-fade-up 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.hero-animate-in {
+  animation: hero-fade-in 1.1s ease both;
+}
+
+.hero-animate-arc {
+  stroke-dasharray: 1400;
+  stroke-dashoffset: 1400;
+  animation: hero-draw-arc 1.8s cubic-bezier(0.22, 1, 0.36, 1) 0.35s forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-animate-up,
+  .hero-animate-in,
+  .hero-animate-arc {
+    animation: none;
+    stroke-dashoffset: 0;
+  }
 }
