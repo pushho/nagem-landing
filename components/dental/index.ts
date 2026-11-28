@@ -14,6 +14,7 @@ export { ExperienceMedia } from "./ExperienceMedia";
 export { ExploreTreatmentsButton } from "./ExploreTreatmentsButton";
 export { HeroActions } from "./HeroActions";
 export { HeroContent } from "./HeroContent";
+export { HeroLeadForm } from "./HeroLeadForm";
 export { HeroLocations } from "./HeroLocations";
 export { HeroMedia } from "./HeroMedia";
 export { NagemExperience } from "./NagemExperience";
