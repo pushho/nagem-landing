@@ -23,11 +23,11 @@ export function TreatmentCard({ treatment }: TreatmentCardProps) {
         />
       </div>
 
-      <div className="relative z-10 mt-auto flex flex-col pr-12">
-        <h3 className="text-[16.5px] leading-snug font-semibold tracking-[-0.015em] text-nagem-ink">
+      <div className="relative z-10 mt-auto flex flex-col md:pr-12">
+        <h3 className="text-[14px] md:text-[16.5px] leading-snug font-semibold tracking-[-0.015em] text-nagem-ink">
           {treatment.title}
         </h3>
-        <p className="mt-2 min-h-[63px] text-[13px] leading-[1.55] text-nagem-muted">
+        <p className="mt-2 min-h-[63px] text-[11px] md:text-[13px] leading-[1.55] text-nagem-muted">
           {treatment.description}
         </p>
       </div>

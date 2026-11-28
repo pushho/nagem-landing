@@ -7,7 +7,7 @@ export default function Home() {
         href="/dental"
         className="font-serif text-2xl text-nagem-ink underline-offset-4 transition hover:text-nagem-gold hover:underline"
       >
-        Nagem Clinic — Dental
+        Nagem Clinic - Dental
       </Link>
     </div>
   );

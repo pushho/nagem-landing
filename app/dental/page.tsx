@@ -3,6 +3,7 @@ import {
   DentalHero,
   DentalNavbar,
   DentalTreatments,
+  FloatingContact,
   NagemExperience,
   PatientReviews,
   SmileCta,
@@ -22,6 +23,7 @@ export default function DentalPage() {
         <SmileCta />
       </main>
       <DentalFooter />
+      <FloatingContact />
     </>
   );
 }

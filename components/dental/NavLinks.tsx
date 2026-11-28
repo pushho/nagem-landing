@@ -1,16 +1,13 @@
 import { ChevronDownIcon } from "./icons";
-
-const links = [
-  { label: "Dental Treatments", href: "#treatments", hasDropdown: true },
-  { label: "Our Dentists", href: "#dentists" },
-  { label: "Reviews", href: "#reviews" },
-  { label: "Locations", href: "#locations" },
-] as const;
+import { primaryNavLinks } from "./nav-links";
 
 export function NavLinks() {
   return (
-    <nav aria-label="Primary" className="hidden items-center gap-7 xl:gap-10 lg:flex">
-      {links.map((link) => (
+    <nav
+      aria-label="Primary"
+      className="hidden items-center gap-7 lg:flex xl:gap-10"
+    >
+      {primaryNavLinks.map((link) => (
         <a
           key={link.label}
           href={link.href}

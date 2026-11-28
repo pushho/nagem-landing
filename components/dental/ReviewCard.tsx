@@ -22,10 +22,17 @@ export function ReviewCard({ review }: ReviewCardProps) {
           </p>
           <div
             className="mt-1 flex items-center gap-0.5 text-nagem-gold"
-            aria-label="5 out of 5 stars"
+            aria-label={`${review.rating ?? 5} out of 5 stars`}
           >
             {Array.from({ length: 5 }).map((_, index) => (
-              <StarIcon key={index} className="h-3.5 w-3.5" />
+              <StarIcon
+                key={index}
+                className={`h-3.5 w-3.5 ${
+                  index < Math.round(review.rating ?? 5)
+                    ? "text-nagem-gold"
+                    : "text-nagem-line"
+                }`}
+              />
             ))}
           </div>
         </div>

@@ -33,9 +33,13 @@ export function SmileCtaBanner() {
           aria-hidden="true"
         />
 
-        <div className="flex flex-wrap items-center gap-3 sm:gap-3.5">
-          <BookAppointmentButton href="#book" tone="light" />
-          <WhatsAppButton tone="light" />
+        <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:gap-3.5">
+          <BookAppointmentButton
+            href="#book"
+            tone="light"
+            className="w-full sm:w-auto"
+          />
+          <WhatsAppButton tone="light" className="w-full justify-center sm:w-auto" />
         </div>
       </div>
     </div>
