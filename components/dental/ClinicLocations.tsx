@@ -3,14 +3,14 @@ import { LocationPinIcon } from "./icons";
 const locations = [
   {
     title: "Our Dubai Locations",
-    subtitle: null,
+    subtitle: "Dental clinic near me",
   },
   {
-    title: "Al Barsha 1",
-    subtitle: "Al Barsha, Dubai",
+    title: "Dental Clinic in Al Barsha",
+    subtitle: "Best dentist in Al Barsha, Dubai",
   },
   {
-    title: "International City",
+    title: "Dentist in International City",
     subtitle: "International City, Dubai",
   },
 ] as const;

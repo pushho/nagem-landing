@@ -14,7 +14,8 @@ export type WhyChooseFeature = {
 export const whyChooseFeatures: WhyChooseFeature[] = [
   {
     title: "Expert Dental Team",
-    description: "Experienced and caring dentists focused on your smile.",
+    description:
+      "Experienced dentists in Dubai focused on comfortable, lasting care.",
     Icon: DiamondIcon,
   },
   {
@@ -25,7 +26,8 @@ export const whyChooseFeatures: WhyChooseFeature[] = [
   },
   {
     title: "Two Convenient Locations",
-    description: "Visit us at Al Barsha 1 or International City, Dubai.",
+    description:
+      "Dental clinic in Al Barsha 1 and dentist in International City, Dubai.",
     Icon: LocationsBadgeIcon,
   },
 ];

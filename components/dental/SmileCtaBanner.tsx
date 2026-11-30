@@ -24,7 +24,8 @@ export function SmileCtaBanner() {
             Ready for a Healthier, Brighter Smile?
           </h2>
           <p className="mt-2.5 text-[14.5px] leading-relaxed text-white/80">
-            Book your dental consultation at Nagem Clinic today.
+            Book the best dentist in Dubai at our affordable dental clinic in
+            Al Barsha or International City today.
           </p>
         </div>
 

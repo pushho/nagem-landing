@@ -18,8 +18,9 @@ export function HeroContent() {
       </h1>
 
       <p className="hero-animate-up mt-4 max-w-[460px] text-[15.5px] leading-[1.55] text-nagem-muted xl:text-[16.5px] [animation-delay:260ms]">
-        From routine cleaning to advanced dental treatments, experience
-        personalized care at Nagem Clinic.
+        From routine cleaning to advanced dental services in Dubai, experience
+        personalized care at our dental clinic in Al Barsha and International
+        City.
       </p>
 
       <div className="mt-6">

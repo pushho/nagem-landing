@@ -24,9 +24,9 @@ export function WhyChooseTitle() {
       <div className="relative z-10 flex h-full items-center px-7 py-8 sm:px-9 lg:px-10 lg:pr-16 xl:pr-20">
         <h2
           id="why-choose-heading"
-          className="max-w-[280px] font-serif text-[1.7rem] leading-[1.2] font-medium tracking-[-0.02em] text-nagem-ink sm:max-w-[300px] sm:text-[1.95rem] lg:text-[2.1rem]"
+          className="max-w-[300px] font-serif text-[1.65rem] leading-[1.2] font-medium tracking-[-0.02em] text-nagem-ink sm:max-w-[320px] sm:text-[1.9rem] lg:text-[2.05rem]"
         >
-          Why Choose Nagem Clinic for Your Dental Care?
+          Why Choose Nagem — Best Dental Clinic in Dubai?
         </h2>
       </div>
     </div>

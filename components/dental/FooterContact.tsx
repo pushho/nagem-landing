@@ -19,16 +19,16 @@ export function FooterContact() {
         <li className="flex items-start gap-2.5 text-[14px] text-nagem-ink/80">
           <LocationPinIcon className="mt-0.5 h-4 w-4 shrink-0 text-nagem-gold" />
           <span>
-            Al Barsha 1
+            Dental clinic in Al Barsha 1
             <span className="mt-0.5 block text-[13px] text-nagem-muted">
-              Al Barsha, Dubai
+              Best dentist in Al Barsha, Dubai
             </span>
           </span>
         </li>
         <li className="flex items-start gap-2.5 text-[14px] text-nagem-ink/80">
           <LocationPinIcon className="mt-0.5 h-4 w-4 shrink-0 text-nagem-gold" />
           <span>
-            International City
+            Dentist in International City
             <span className="mt-0.5 block text-[13px] text-nagem-muted">
               International City, Dubai
             </span>

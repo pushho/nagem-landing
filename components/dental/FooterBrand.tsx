@@ -7,8 +7,8 @@ export function FooterBrand() {
       {/* <NavLogo /> */}
       <Image src="/nagem-logo.png" alt="Nagem Clinic" width={100} height={100} className="w-auto h-[40px] bg-nagem-gold/80 rounded-lg" />
       <p className="mt-4 text-[14px] leading-relaxed text-nagem-muted">
-        Premium dental care in Dubai - personalized treatments for healthier,
-        more confident smiles.
+        Affordable dental clinic in Dubai with personalized dental care near
+        Al Barsha and International City for healthier, more confident smiles.
       </p>
     </div>
   );

@@ -21,8 +21,8 @@ export function ExperienceContent() {
       </h2>
 
       <p className="mt-4 max-w-[380px] text-[15px] leading-relaxed text-nagem-muted">
-        A modern, welcoming space designed for a relaxed and positive dental
-        experience.
+        A modern dental clinic near Al Barsha and International City, designed
+        for a relaxed, positive visit with a trusted dentist in Dubai.
       </p>
 
       <ul className="mt-7 space-y-3.5">
