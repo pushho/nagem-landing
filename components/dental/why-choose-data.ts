@@ -27,7 +27,7 @@ export const whyChooseFeatures: WhyChooseFeature[] = [
   {
     title: "Two Convenient Locations",
     description:
-      "Dental clinic in Al Barsha 1 and dentist in International City, Dubai.",
+      "1. Dental clinic in Al Barsha 1\n2. International City, Dubai.",
     Icon: LocationsBadgeIcon,
   },
 ];

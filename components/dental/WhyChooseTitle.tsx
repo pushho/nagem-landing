@@ -26,7 +26,7 @@ export function WhyChooseTitle() {
           id="why-choose-heading"
           className="max-w-[300px] font-serif text-[1.65rem] leading-[1.2] font-medium tracking-[-0.02em] text-nagem-ink sm:max-w-[320px] sm:text-[1.9rem] lg:text-[2.05rem]"
         >
-          Why Choose Nagem — Best Dental Clinic in Dubai?
+          Best Dental Clinic in Dubai - for all your dental needs
         </h2>
       </div>
     </div>

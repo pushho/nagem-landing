@@ -14,7 +14,7 @@ export function WhyChooseFeatureItem({ feature }: WhyChooseFeatureItemProps) {
         <h3 className="text-[15px] font-semibold tracking-[-0.01em] text-nagem-ink">
           {title}
         </h3>
-        <p className="mt-1.5 text-[13px] leading-relaxed text-nagem-muted">
+        <p className="mt-1.5 whitespace-pre-line text-[13px] leading-relaxed text-nagem-muted">
           {description}
         </p>
       </div>
