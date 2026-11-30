@@ -38,7 +38,7 @@ export function readLeadFromFormData(formData: FormData): {
         phone: "",
         clinic: "",
         treatment: "",
-        page: "/dental",
+        page: "/ads/dental-clinic-dubai/",
         attribution: Object.fromEntries(
           attributionKeys.map((key) => [key, ""]),
         ) as LeadPayload["attribution"],
@@ -51,7 +51,7 @@ export function readLeadFromFormData(formData: FormData): {
   const phone = read("phone", 24);
   const clinic = read("clinic", 40);
   const treatment = read("treatment", 80);
-  const page = read("page", 300) || "/dental";
+  const page = read("page", 300) || "/ads/dental-clinic-dubai/";
   const digits = phone.replace(/\D/g, "");
 
   const fieldErrors: Partial<Record<LeadField, string>> = {};

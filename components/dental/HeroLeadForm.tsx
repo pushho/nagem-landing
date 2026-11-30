@@ -235,7 +235,7 @@ function AttributionFields() {
 
   return (
     <>
-      <input type="hidden" name="page" value="/dental" />
+      <input type="hidden" name="page" value="/ads/dental-clinic-dubai/" />
       {attributionKeys.map((key) => (
         <input
           key={key}

@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { assetPath } from "@/lib/paths";
 import { ArrowRightIcon } from "./icons";
 import type { Treatment } from "./treatments-data";
 
@@ -14,7 +15,7 @@ export function TreatmentCard({ treatment }: TreatmentCardProps) {
     >
       <div className="relative mx-auto mb-1 aspect-[1/0.92] w-full max-w-[210px] shrink-0">
         <Image
-          src={treatment.image}
+          src={assetPath(treatment.image)}
           alt=""
           fill
           sizes="(min-width: 1024px) 210px, 45vw"

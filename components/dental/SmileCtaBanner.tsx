@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { assetPath } from "@/lib/paths";
 import { BookAppointmentButton } from "./BookAppointmentButton";
 import { WhatsAppButton } from "./WhatsAppButton";
 
@@ -6,7 +7,7 @@ export function SmileCtaBanner() {
   return (
     <div className="relative overflow-hidden rounded-[22px] bg-black">
       <Image
-        src="/assets/dubai-skyline-golden-dusk.webp"
+        src={assetPath("/assets/dubai-skyline-golden-dusk.webp")}
         alt=""
         fill
         sizes="(min-width: 1280px) 1100px, 100vw"

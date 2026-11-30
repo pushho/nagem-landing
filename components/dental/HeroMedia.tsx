@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { assetPath } from "@/lib/paths";
 
 const FRAME_PATH =
   "M330 0 H1000 V640 C905 800 790 905 640 945 C500 982 270 992 70 1000 C75 520 220 120 330 0 Z";
@@ -23,7 +24,7 @@ export function HeroMedia() {
           }}
         >
           <Image
-            src="/dental-hero.webp"
+            src={assetPath("/dental-hero.webp")}
             alt="Dentist consulting with a patient in a modern Nagem Clinic treatment room"
             fill
             priority
@@ -70,7 +71,7 @@ export function HeroMedia() {
 
       <div className="hero-animate-in relative h-[300px] w-full overflow-hidden sm:h-[380px] lg:hidden [animation-delay:120ms]">
         <Image
-          src="/dental-hero.webp"
+          src={assetPath("/dental-hero.webp")}
           alt="Dentist consulting with a patient in a modern Nagem Clinic treatment room"
           fill
           priority
