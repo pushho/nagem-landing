@@ -20,6 +20,7 @@ export { HeroContent } from "./HeroContent";
 export { HeroLeadForm } from "./HeroLeadForm";
 export { HeroLocations } from "./HeroLocations";
 export { HeroMedia } from "./HeroMedia";
+export { HeroOffers } from "./HeroOffers";
 export { NagemExperience } from "./NagemExperience";
 export { NavActions } from "./NavActions";
 export { NavLinks } from "./NavLinks";

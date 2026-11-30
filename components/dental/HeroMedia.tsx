@@ -23,12 +23,12 @@ export function HeroMedia() {
           }}
         >
           <Image
-            src="/dental-hero.png"
-            alt="Patient with a confident smile against the Dubai skyline"
+            src="/dental-hero.webp"
+            alt="Dentist consulting with a patient in a modern Nagem Clinic treatment room"
             fill
             priority
             sizes="64vw"
-            className="object-cover object-[center_20%]"
+            className="object-cover object-[68%_center]"
           />
           <div className="absolute inset-y-0 left-0 w-[30%] bg-gradient-to-r from-nagem-ivory/70 to-transparent" />
           <div className="absolute inset-x-0 bottom-0 h-[18%] bg-gradient-to-t from-nagem-cream/90 to-transparent" />
@@ -70,12 +70,12 @@ export function HeroMedia() {
 
       <div className="hero-animate-in relative h-[300px] w-full overflow-hidden sm:h-[380px] lg:hidden [animation-delay:120ms]">
         <Image
-          src="/dental-hero.png"
-          alt="Patient with a confident smile against the Dubai skyline"
+          src="/dental-hero.webp"
+          alt="Dentist consulting with a patient in a modern Nagem Clinic treatment room"
           fill
           priority
           sizes="(min-width: 1024px) 0px, 100vw"
-          className="object-cover object-[75%_20%]"
+          className="object-cover object-[72%_center]"
         />
         <div className="absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-nagem-cream to-transparent" />
       </div>

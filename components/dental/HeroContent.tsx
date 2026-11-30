@@ -3,7 +3,7 @@ import { HeroLocations } from "./HeroLocations";
 
 export function HeroContent() {
   return (
-    <div className="w-full max-w-[520px] py-8 lg:py-10">
+    <div className="w-full max-w-[520px] py-8 lg:py-6">
       <div className="hero-animate-up mb-4 flex items-center gap-4 [animation-delay:80ms]">
         <p className="text-[12px] font-medium tracking-[0.26em] text-nagem-gold-dark uppercase">
           Dental Care in Dubai
