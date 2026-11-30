@@ -1,0 +1,16 @@
+Options -MultiViews
+RewriteEngine On
+
+# Prefer directory indexes for exported pages (trailingSlash: true).
+DirectoryIndex index.html
+
+# Keep clean URLs working if someone requests a path without a trailing slash.
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_URI} !/$
+RewriteRule ^(.*)$ /$1/ [R=301,L]
+
+# Serve the matching exported folder when the request has a trailing slash.
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^(.*)/$ /$1/index.html [L]

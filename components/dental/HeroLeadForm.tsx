@@ -1,8 +1,7 @@
 "use client";
 
-import { useActionState, useEffect, useState, Suspense } from "react";
+import { useEffect, useState, Suspense, type FormEvent } from "react";
 import { useSearchParams } from "next/navigation";
-import { submitLead } from "@/app/dental/actions";
 import { CheckCircleIcon, ChevronDownIcon } from "./icons";
 import {
   attributionKeys,
@@ -10,7 +9,16 @@ import {
   initialLeadFormState,
   treatmentOptions,
   type LeadField,
+  type LeadFormState,
 } from "./lead-options";
+import {
+  buildWeb3FormsBody,
+  readLeadFromFormData,
+  successMessage,
+  validationErrorState,
+} from "./lead-validation";
+
+const WEB3FORMS_ENDPOINT = "https://api.web3forms.com/submit";
 
 const fieldClass =
   "h-11 w-full rounded-[10px] border border-nagem-line bg-nagem-ivory px-3.5 text-[14.5px] text-nagem-ink outline-none transition placeholder:text-nagem-muted/70 focus:border-nagem-gold aria-invalid:border-[#9a3b32]";
@@ -25,10 +33,8 @@ const emptyLeadValues: LeadValues = {
 };
 
 export function HeroLeadForm() {
-  const [state, formAction, pending] = useActionState(
-    submitLead,
-    initialLeadFormState,
-  );
+  const [state, setState] = useState<LeadFormState>(initialLeadFormState);
+  const [pending, setPending] = useState(false);
   const [values, setValues] = useState<LeadValues>(emptyLeadValues);
 
   function updateValue(field: LeadField, value: string) {
@@ -45,6 +51,70 @@ export function HeroLeadForm() {
       form_id: "hero_lead",
     });
   }, [state.status]);
+
+  async function handleSubmit(event: FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+
+    const formData = new FormData(event.currentTarget);
+    const { honeypot, payload, fieldErrors } = readLeadFromFormData(formData);
+
+    if (honeypot) {
+      setState({ status: "success", message: successMessage });
+      return;
+    }
+
+    if (Object.keys(fieldErrors).length > 0) {
+      setState(validationErrorState(fieldErrors));
+      return;
+    }
+
+    const accessKey = process.env.NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY;
+
+    if (!accessKey) {
+      setState({
+        status: "error",
+        message: "We couldn't send your request. Please call us or try again.",
+      });
+      return;
+    }
+
+    setPending(true);
+    setState(initialLeadFormState);
+
+    try {
+      const response = await fetch(WEB3FORMS_ENDPOINT, {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json",
+        },
+        body: JSON.stringify(buildWeb3FormsBody(accessKey, payload)),
+      });
+
+      const result = (await response.json().catch(() => null)) as {
+        success?: boolean;
+      } | null;
+
+      if (!response.ok || !result?.success) {
+        setState({
+          status: "error",
+          message:
+            "We couldn't send your request. Please call us or try again.",
+        });
+        return;
+      }
+
+      setState({ status: "success", message: successMessage });
+      setValues(emptyLeadValues);
+    } catch {
+      setState({
+        status: "error",
+        message: "We couldn't send your request. Please call us or try again.",
+      });
+    } finally {
+      setPending(false);
+    }
+  }
 
   return (
     <div
@@ -68,7 +138,7 @@ export function HeroLeadForm() {
           </a>
         </div>
       ) : (
-        <form action={formAction} className="relative">
+        <form onSubmit={handleSubmit} className="relative" noValidate>
           <p className="text-[12px] font-medium tracking-[0.2em] text-nagem-gold-dark uppercase">
             Request a callback
           </p>
